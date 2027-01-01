@@ -4,11 +4,11 @@ using System.Globalization;
 
 if (args.Length < 1)
 {
-    Console.Error.WriteLine("Probe <cb1.2.0|0.7.1|2.8.50|3.4.0> [key ...]");
+    Console.Error.WriteLine("Probe <cb1.0|0.7.1|2.8.50|3.4.0> [key ...]");
     return 2;
 }
 
-#if MEMBERREADER || READER071 || READER2850 || READER340
+#if READERCB10 || READER071 || READER2850 || READER340
 string Data(string name) => Path.Combine("local", name, "Data");
 #if READER071 || READER2850 || READER340
 string Key(int id) => id.ToString(CultureInfo.InvariantCulture);
@@ -17,10 +17,11 @@ BlockSource source;
 string[] keys;
 switch (args[0])
 {
-#if MEMBERREADER
-    case "cb1.2.0":
+#if READERCB10
+    case "cb1.2.0": // Legacy command-line alias.
+    case "cb1.0":
     {
-        var reader = Hk4e.Assets.MemberReader.OpenOriginal(Data("MemberReader"));
+        var reader = Hk4e.Assets.ReaderCB10.ReaderCB10.OpenOriginal(Data("ReaderCB10"));
         source = Adapters.From(reader);
         keys = reader.Members.GroupBy(m => m.Block).First(g => g.Count() >= 3)
             .OrderBy(m => m.Size).Take(3).Select(m => m.Name).ToArray();

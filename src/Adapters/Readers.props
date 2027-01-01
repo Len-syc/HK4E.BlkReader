@@ -1,9 +1,9 @@
 <Project>
-  <PropertyGroup Condition="Exists('$(ReaderRoot)MemberReader/Bin/Hk4e.MemberReader.dll')">
-    <DefineConstants>$(DefineConstants);MEMBERREADER</DefineConstants>
+  <PropertyGroup Condition="Exists('$(ReaderRoot)ReaderCB10/Bin/Hk4e.ReaderCB10.dll')">
+    <DefineConstants>$(DefineConstants);READERCB10</DefineConstants>
   </PropertyGroup>
-  <ItemGroup Condition="Exists('$(ReaderRoot)MemberReader/Bin/Hk4e.MemberReader.dll')">
-    <Reference Include="Hk4e.MemberReader" HintPath="$(ReaderRoot)MemberReader/Bin/Hk4e.MemberReader.dll" />
+  <ItemGroup Condition="Exists('$(ReaderRoot)ReaderCB10/Bin/Hk4e.ReaderCB10.dll')">
+    <Reference Include="Hk4e.ReaderCB10" HintPath="$(ReaderRoot)ReaderCB10/Bin/Hk4e.ReaderCB10.dll" />
   </ItemGroup>
   <PropertyGroup Condition="Exists('$(ReaderRoot)Reader071/Bin/Hk4e.Reader071.dll')">
     <DefineConstants>$(DefineConstants);READER071</DefineConstants>

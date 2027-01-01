@@ -12,10 +12,10 @@ public static class Adapters
 {
     private static string Key(int id) => id.ToString(CultureInfo.InvariantCulture);
 
-#if MEMBERREADER
-    public static BlockSource From(Hk4e.Assets.IMemberReader reader)
+#if READERCB10
+    public static BlockSource From(Hk4e.Assets.ReaderCB10.IReaderCB10 reader)
     {
-        if (!reader.IsOriginal) throw new ArgumentException("Use OpenOriginal for CB1.2.0.");
+        if (!reader.IsOriginal) throw new ArgumentException("Use OpenOriginal for CB1.0.");
         return new BlockSource(key =>
         {
             var member = reader.Resolve(key);
