@@ -1,0 +1,26 @@
+<Project>
+  <PropertyGroup Condition="Exists('$(ReaderRoot)MemberReader/Bin/Hk4e.MemberReader.dll')">
+    <DefineConstants>$(DefineConstants);MEMBERREADER</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup Condition="Exists('$(ReaderRoot)MemberReader/Bin/Hk4e.MemberReader.dll')">
+    <Reference Include="Hk4e.MemberReader" HintPath="$(ReaderRoot)MemberReader/Bin/Hk4e.MemberReader.dll" />
+  </ItemGroup>
+  <PropertyGroup Condition="Exists('$(ReaderRoot)Reader071/Bin/Hk4e.Reader071.dll')">
+    <DefineConstants>$(DefineConstants);READER071</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup Condition="Exists('$(ReaderRoot)Reader071/Bin/Hk4e.Reader071.dll')">
+    <Reference Include="Hk4e.Reader071" HintPath="$(ReaderRoot)Reader071/Bin/Hk4e.Reader071.dll" />
+  </ItemGroup>
+  <PropertyGroup Condition="Exists('$(ReaderRoot)Reader2850/Bin/Hk4e.Reader2850.dll')">
+    <DefineConstants>$(DefineConstants);READER2850</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup Condition="Exists('$(ReaderRoot)Reader2850/Bin/Hk4e.Reader2850.dll')">
+    <Reference Include="Hk4e.Reader2850" HintPath="$(ReaderRoot)Reader2850/Bin/Hk4e.Reader2850.dll" />
+  </ItemGroup>
+  <PropertyGroup Condition="Exists('$(ReaderRoot)Reader340/Bin/Hk4e.Reader340.dll')">
+    <DefineConstants>$(DefineConstants);READER340</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup Condition="Exists('$(ReaderRoot)Reader340/Bin/Hk4e.Reader340.dll')">
+    <Reference Include="Hk4e.Reader340" HintPath="$(ReaderRoot)Reader340/Bin/Hk4e.Reader340.dll" />
+  </ItemGroup>
+</Project>

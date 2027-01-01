@@ -1,0 +1,9 @@
+<Project>
+  <PropertyGroup Condition="!$(MSBuildProjectDirectory.StartsWith('$(MSBuildThisFileDirectory)local'))">
+    <LangVersion>10.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <ReaderRoot>$(MSBuildThisFileDirectory)local/</ReaderRoot>
+  </PropertyGroup>
+</Project>

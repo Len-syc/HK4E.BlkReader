@@ -1,0 +1,15 @@
+/local/
+[Bb]in/
+[Oo]bj/
+.vs/
+.idea/
+*.user
+*.dll
+*.pdb
+*.bytes
+*.blk
+*.zip
+*.log
+*.exe
+*.local.*
+.env*
